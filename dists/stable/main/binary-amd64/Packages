@@ -1,0 +1,18 @@
+Package: reqjet
+Architecture: amd64
+Version: 0.1.7
+Priority: optional
+Section: devel
+Maintainer: mtbsoftware <https://www.reqjet.com>
+Depends: libc6, libgcc-s1, libstdc++6, zlib1g, libfontconfig1, libx11-6, libice6, libsm6, libicu78 | libicu77 | libicu76 | libicu75 | libicu74 | libicu72 | libicu70 | libicu67 | libicu66 | libicu63
+Filename: pool/main/r/reqjet/reqjet_0.1.7_amd64.deb
+Size: 37881456
+MD5sum: 5ed61045b5dcd6d005c296f03b9c79f0
+SHA1: 2abbb4fb5e9c8b745a0cba2e5e0ec2ccb9b2ced9
+SHA256: 382af56f329e92c5ded9194220c2421e83760f7779c1bfef5d099711182e400c
+SHA512: 920e54db596b3a2400fea018263706b8aaac7e90a7666cf5a28ab816e13c09fc9f687f5646ae6735a9dbd0d2f298b2df27a31408568c89cf29f6dccbb5f0747d
+Homepage: https://www.reqjet.com
+Description: API client for .http files
+ Send, test and mock HTTP requests saved as plain .http files, the format Visual Studio,
+ VS Code REST Client and JetBrains IDEs use.
+

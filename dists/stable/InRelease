@@ -1,0 +1,47 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Date: Sat, 12 Dec 2026 16:27:55 +0000
+Description: Reqjet, the API client for .http files
+Label: Reqjet
+Origin: Reqjet
+Suite: stable
+MD5Sum:
+ a9d3ddf32c2856f43a678cd84255621d              905 main/binary-amd64/Packages
+ db1668dc9b5ca021a45fc3b6e82bda30              585 main/binary-amd64/Packages.gz
+ 41597ce36bf57dd753958818e4ec22a9              905 main/binary-arm64/Packages
+ 07e636c4305235863ca608ace20c13be              584 main/binary-arm64/Packages.gz
+SHA1:
+ 8042dcbc101c28e51226319162278015f8bad347              905 main/binary-amd64/Packages
+ ccb98f926d337cd7a6de61f89cbdcd2695961196              585 main/binary-amd64/Packages.gz
+ 0ec60475be34a3543392b8144cb5a89880cf182d              905 main/binary-arm64/Packages
+ 4b5f6b88b0bbb439574d45dc83dea0213956f4bf              584 main/binary-arm64/Packages.gz
+SHA256:
+ a8002c60c0962c113b84c20dcdc89216ec980b5d0e014ee6139fbab8dd80b703              905 main/binary-amd64/Packages
+ 3e96f4e0df5557e0b4bc3098d7e117b673823e5ff01dfcd5a76473a9b317bb87              585 main/binary-amd64/Packages.gz
+ 10fc987872da454007045f022db380fd8494f98613702a1fd182fa7aa23a3f13              905 main/binary-arm64/Packages
+ 95ee95828eb2c6e9da550a0d79dc24c972781937ccb16bbfb5b0ad028708a567              584 main/binary-arm64/Packages.gz
+SHA512:
+ e7a6506826acc4fb668b41e7da9b4fb263bf06817b686ea7cd36cf594e5e25814800a9bc9beafd4c2a9f500a91768c8152c68b31a9d728a61c9104d769fd38b9              905 main/binary-amd64/Packages
+ 6f93150f230ab81023902f0bffb208796e881aa40f5b4ed0c95e57d3c1a20dbf41b6a4ee96dfb6005dcc0ec7f33b32356924021c48cfcec8678114710dd417a6              585 main/binary-amd64/Packages.gz
+ e1679ea5ab64c9cd8783fd0baec86e25890a97e6379c4aed9525b4f40c05af8768acf49488fa48ee0fda02ab6a49bb09fbfea589ea933f0a0ef7764af36055ce              905 main/binary-arm64/Packages
+ d5424f8dffbce7206ca442a71a68b30dab17b8159e27c49da9e74e1adf59ee8b98626e31ca512d40adb9f1dfdbb134ba55c25f2239169797a90065ff3152ffc7              584 main/binary-arm64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEYsrt8/fPmnm2m9uv32a34Prb5z0FAmsddgsACgkQ32a34Prb
+5z1sZg/9FOJ0aYPKv7e9784h4W1P0M5gDnUeu92eLWv0JJt/22FxJNptT9hczQoz
+UUxwFKYSksbFDYvQmTlsnNbwvBT4tFangGmWJh3wjPWjG9VDReg6MM6O8sKGyMAe
+B9BomPGoKntyiDa3yO17qxB9jxvZsBsuC63vm135dE/PldB7bEa06DCagNI5/AF3
+ruEdTHGXPu3hqBiP0pBX+N12DUzoI8uuh31modAsdkvZ5MStT7j1R+7bSNTqzftj
+BTeNhwREvtIfM5aWx/e6GrcFcrWk6oPcHDFosPQE/YCgXaixxdGwUjx435ygbdad
+0qAmi3J2NsxXZW3C7PnTzzjicJMb9Oq88pidkCp4b4wfHavMDggSyraRVBWslvJv
+C8HTWhVYAN+8z05ZRmZ/FCfbsxp1qtWBUEv4i0lrOwyM+xo7wO5aeWVZCaq1Uh8e
+/Sd29wfw7/viQ7IAHD1vk54FvCuSy5zc2k79Ep7ozoofcBHkNJMseSg1yJE5+G1l
+xaZB1dVgrHdEJz7Jgs1qajgnyUd6FJhKy/BXXA9/CHy5vVezTveNTvoagxEPv+eL
+x4KfslTITxnc0Cez4gCaarIfapoHbFKBG0h861WlQ9rhQwhonLA67mElR1oAePaY
+iGCDZ25uobegmmsBTUFDuJNmS5GQ3iTj3xvURfw+sw/30RTYPkI=
+=HA7T
+-----END PGP SIGNATURE-----

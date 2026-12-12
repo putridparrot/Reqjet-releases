@@ -1,0 +1,28 @@
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Date: Sat, 12 Dec 2026 16:27:55 +0000
+Description: Reqjet, the API client for .http files
+Label: Reqjet
+Origin: Reqjet
+Suite: stable
+MD5Sum:
+ a9d3ddf32c2856f43a678cd84255621d              905 main/binary-amd64/Packages
+ db1668dc9b5ca021a45fc3b6e82bda30              585 main/binary-amd64/Packages.gz
+ 41597ce36bf57dd753958818e4ec22a9              905 main/binary-arm64/Packages
+ 07e636c4305235863ca608ace20c13be              584 main/binary-arm64/Packages.gz
+SHA1:
+ 8042dcbc101c28e51226319162278015f8bad347              905 main/binary-amd64/Packages
+ ccb98f926d337cd7a6de61f89cbdcd2695961196              585 main/binary-amd64/Packages.gz
+ 0ec60475be34a3543392b8144cb5a89880cf182d              905 main/binary-arm64/Packages
+ 4b5f6b88b0bbb439574d45dc83dea0213956f4bf              584 main/binary-arm64/Packages.gz
+SHA256:
+ a8002c60c0962c113b84c20dcdc89216ec980b5d0e014ee6139fbab8dd80b703              905 main/binary-amd64/Packages
+ 3e96f4e0df5557e0b4bc3098d7e117b673823e5ff01dfcd5a76473a9b317bb87              585 main/binary-amd64/Packages.gz
+ 10fc987872da454007045f022db380fd8494f98613702a1fd182fa7aa23a3f13              905 main/binary-arm64/Packages
+ 95ee95828eb2c6e9da550a0d79dc24c972781937ccb16bbfb5b0ad028708a567              584 main/binary-arm64/Packages.gz
+SHA512:
+ e7a6506826acc4fb668b41e7da9b4fb263bf06817b686ea7cd36cf594e5e25814800a9bc9beafd4c2a9f500a91768c8152c68b31a9d728a61c9104d769fd38b9              905 main/binary-amd64/Packages
+ 6f93150f230ab81023902f0bffb208796e881aa40f5b4ed0c95e57d3c1a20dbf41b6a4ee96dfb6005dcc0ec7f33b32356924021c48cfcec8678114710dd417a6              585 main/binary-amd64/Packages.gz
+ e1679ea5ab64c9cd8783fd0baec86e25890a97e6379c4aed9525b4f40c05af8768acf49488fa48ee0fda02ab6a49bb09fbfea589ea933f0a0ef7764af36055ce              905 main/binary-arm64/Packages
+ d5424f8dffbce7206ca442a71a68b30dab17b8159e27c49da9e74e1adf59ee8b98626e31ca512d40adb9f1dfdbb134ba55c25f2239169797a90065ff3152ffc7              584 main/binary-arm64/Packages.gz
